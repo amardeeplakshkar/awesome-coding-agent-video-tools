@@ -1,6 +1,6 @@
 # 🎬 Awesome Coding Agent Video Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-21-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
 
 A curated list of coding agent video tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos.
 
@@ -48,6 +48,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [Rea-Video](https://github.com/JuneYaooo/rea-video) | Reverse-engineers any video shot by shot and explains how to remake it. |
 | [AutoClip](https://github.com/zhouxiaoka/autoclip) | Turns a long video into short clips with captions, covers and post copy, rendered locally. |
 | [video-use](https://github.com/browser-use/video-use) | Edit videos with coding agents. |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | Local-first desktop video editor with a built-in MCP server, so Claude Code, Codex or Cursor can edit the same timeline you do. |
 
 ## Motion, Effects and Export
 
