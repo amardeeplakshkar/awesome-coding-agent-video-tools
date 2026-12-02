@@ -48,6 +48,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [Rea-Video](https://github.com/JuneYaooo/rea-video) | Reverse-engineers any video shot by shot and explains how to remake it. |
 | [AutoClip](https://github.com/zhouxiaoka/autoclip) | Turns a long video into short clips with captions, covers and post copy, rendered locally. |
 | [video-use](https://github.com/browser-use/video-use) | Edit videos with coding agents. |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Its built-in VideoStudio trims and annotates supplied footage, and Claude Code inside Orkas can produce additional aspect ratios from the same cuts. |
 | [CutVoke](https://github.com/frankShan001/CutVoke) | Local-first desktop video editor with a built-in MCP server, so Claude Code, Codex or Cursor can edit the same timeline you do. |
 
 ## Motion, Effects and Export
