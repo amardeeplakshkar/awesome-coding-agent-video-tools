@@ -1,6 +1,6 @@
 # 🎬 Awesome Coding Agent Video Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-22-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-24-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
 
 A curated list of coding agent video tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos.
 
@@ -50,8 +50,12 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [video-use](https://github.com/browser-use/video-use) | Edit videos with coding agents. |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Its built-in VideoStudio trims and annotates supplied footage, and Claude Code inside Orkas can produce additional aspect ratios from the same cuts. |
 | [CutVoke](https://github.com/frankShan001/CutVoke) | Local-first desktop video editor with a built-in MCP server, so Claude Code, Codex or Cursor can edit the same timeline you do. |
+| [tday.com](https://tday.com/) | Your coding agent records your app on your machine and tday.com returns a narrated, branded product demo video, free plan with no card. |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | MIT video workspace where a coding agent scripts, voices, scores and renders MP4s using open models. |
 
 ## Motion, Effects and Export
+
+
 
 | Tool | What it does |
 | --- | --- |
