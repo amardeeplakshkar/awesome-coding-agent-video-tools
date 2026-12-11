@@ -1,6 +1,6 @@
 # 🎬 Awesome Coding Agent Video Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-29-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-30-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
 
 A curated list of coding agent video tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos.
 
@@ -55,6 +55,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [Agent Video Toolkit](https://github.com/LukeMcE/agent-video-toolkit) | Agent toolkit that turns long recordings into short captioned clips and thumbnails. |
 | [Dark Studio](https://darkstud.io/) | Mac video editor with an MCP server so Claude Code, Codex and Cursor can edit footage into polished videos. |
 | [Excalideo](https://excalideo.com) | Free browser video editor where Claude, ChatGPT and MCP agents edit your real timeline live, with files staying on your device. |
+| [Vidmoat](https://www.vidmoat.com/) | Hosted browser video editor with a remote MCP server so Claude, ChatGPT and Cursor can edit a real multi-track timeline and render MP4s. |
 | [BashCut](https://github.com/dongnguyenvie/BashCut) | Free native macOS video editor that Claude Code and Codex drive through its CLI or MCP server, with layered timeline and captions. |
 | [Open Capture](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture) | Open-source plugin that lets Claude Code, Codex, Cursor and MCP agents record an app, edit a demo or before-and-after video, and draft it for a pull request. |
 
