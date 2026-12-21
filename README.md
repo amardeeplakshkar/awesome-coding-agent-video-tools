@@ -1,12 +1,12 @@
 # 🎬 Awesome Coding Agent Video Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-49-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-50-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
 
-AI coding agent video tools: 49 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
+AI coding agent video tools: 50 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
 
 ## Why This List - AI Video Agent Skills and Tools
 
-Coding agents can now write, render and edit video: HTML or React becomes an MP4, a topic becomes a narrated explainer, and a long recording becomes short clips. This list keeps it simple: 49 AI video agent skills and tools that help Claude Code, Codex, Cursor and other coding agents make real videos, from video-as-code render engines to editing agents and caption tools. It focuses on agent-made video, not text-to-video models. Each entry is one line: name, what it does, and link.
+Coding agents can now write, render and edit video: HTML or React becomes an MP4, a topic becomes a narrated explainer, and a long recording becomes short clips. This list keeps it simple: 50 AI video agent skills and tools that help Claude Code, Codex, Cursor and other coding agents make real videos, from video-as-code render engines to editing agents and caption tools. It focuses on agent-made video, not text-to-video models. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -45,6 +45,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [ReelStyles Free](https://github.com/reelstyles/reelstyles-free) | 10 MIT video style kits for Claude Code, Codex and Cursor - the agent animates each film as HyperFrames HTML and renders the MP4 locally. |
 | [OpenClips](https://github.com/openclips/skills) | MIT MCP server and skills for Claude Code, Codex and Cursor to direct brand-consistent video ads and reels, with free local planning and rendering. |
 | [Magic Hour Skills](https://github.com/magichourhq/skills) | Official MIT-licensed agent skills and MCP workflows for Claude Code, Codex and Cursor to generate and edit AI video, image and audio assets via Magic Hour. |
+| [Maestro Video Skill](https://github.com/AceDataCloud/Skills/tree/main/skills/maestro-video) | Produces a narrated, captioned draft from a brief and reference assets, with task lookup and revisions through the metered Maestro API. |
 | [reanimate](https://github.com/NiazMorshed2007/reanimate) | Free MIT Claude Code skill that reverse-engineers any web animation frame by frame, rebuilds it in your code and checks the copy until the motion matches |
 | [pixelfx](https://github.com/patch-gg/pixelfx) | 244 code-based pixel art effects plus a free MIT Claude Code skill that drafts, renders and refines new effects and exports sprite sheets |
 | [Cinetic](https://github.com/Leonxlnx/cinetic) | Free MIT motion design skill that turns a brief into a launch film with editable code, rendered locally. |
