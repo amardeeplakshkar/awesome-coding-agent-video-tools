@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-52-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
 
-AI coding agent video tools: 52 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
+AI coding agent video tools: 53 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
 
 ## Why This List - AI Video Agent Skills and Tools
 
@@ -67,6 +67,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Its built-in VideoStudio trims and annotates supplied footage for AI agent video production. |
 | [Video Agent](https://github.com/Nisa2/video-agent) | AI video generation agent that creates videos from text prompts with scene planning. |
 | [Palmier Pro](https://palmier.io/) | Free AI-native video editor with an MCP server so Claude Code and Codex can edit your timeline. |
+| [MartLLM](https://github.com/AL-Global-Org/martllm) | MCP server an agent calls for video, image, music and speech generation. Each paid call is quoted with a hard maximum first, and the call is refused if it could exceed that. Prepaid, no free tier. |
 | [Agent Video Toolkit](https://github.com/LukeMcE/agent-video-toolkit) | Agent toolkit that turns long recordings into short captioned clips and thumbnails. |
 | [Dark Studio](https://darkstud.io/) | Mac video editor with an MCP server so Claude Code, Codex and Cursor can edit footage into polished videos. |
 | [Excalideo](https://excalideo.com) | Free browser video editor where Claude, ChatGPT and MCP agents edit your real timeline live, with files staying on your device. |
