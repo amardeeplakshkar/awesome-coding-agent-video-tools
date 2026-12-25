@@ -1,8 +1,8 @@
 # 🎬 Awesome Coding Agent Video Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-57-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-58-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
 
-AI coding agent video tools: 57 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
+AI coding agent video tools: 58 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
 
 ## Why This List - AI Video Agent Skills and Tools
 
@@ -59,6 +59,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [Wrap Anything](https://github.com/Butter-Creatives/wrap-anything) | Free MIT skill that turns any data into a Wrapped-style year-in-review video, rendered as a 1080x1920 60fps vertical video |
 | [Copy Video Style](https://github.com/jasonc00person/claude-copy-style) | Free Claude Code skill that copies any video's editing style into a style card and renders an original example video in that style |
 | [banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | Free MIT skill that turns one flat image into a 60fps 2.5D parallax reel with transparent layers and 6 camera presets |
+| [MartLLM video skill](https://github.com/AL-Global-Org/martllm-claude-plugin) | Paid MIT skill that makes a video from a prompt or a first frame with a price ceiling quoted before the render, so a batch is priced before it spends. |
 
 ## Editing and Production Agents
 
