@@ -6,12 +6,12 @@ AI coding agent video tools: 58 curated tools and AI video agent skills - render
 
 ## Why This List - AI Video Agent Skills and Tools
 
-Coding agents can now write, render and edit video: HTML or React becomes an MP4, a topic becomes a narrated explainer, and a long recording becomes short clips. This list keeps it simple: 57 AI video agent skills and tools that help Claude Code, Codex, Cursor and other coding agents make real videos, from video-as-code render engines to editing agents and caption tools. It focuses on agent-made video, not text-to-video models. Each entry is one line: name, what it does, and link.
+Coding agents can now write, render and edit video: HTML or React becomes an MP4, a topic becomes a narrated explainer, and a long recording becomes short clips. This list keeps it simple: 58 AI video agent skills and tools that help Claude Code, Codex, Cursor and other coding agents make real videos, from video-as-code render engines to editing agents and caption tools. It focuses on agent-made video, not text-to-video models. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Video Render Engines](#video-render-engines) (6)
-- [Agent Video Skills](#agent-video-skills) (26)
+- [Agent Video Skills](#agent-video-skills) (27)
 - [Editing and Production Agents](#editing-and-production-agents) (22)
 - [Motion, Effects and Export](#motion-effects-and-export) (3)
 - [Related Lists](#related-lists)
