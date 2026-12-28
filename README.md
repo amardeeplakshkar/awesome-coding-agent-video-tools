@@ -1,17 +1,17 @@
 # 🎬 Awesome Coding Agent Video Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-65-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-67-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
 
-AI coding agent video tools: 65 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
+AI coding agent video tools: 67 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
 
 ## Why This List - AI Video Agent Skills and Tools
 
-Coding agents can now write, render and edit video: HTML or React becomes an MP4, a topic becomes a narrated explainer, and a long recording becomes short clips. This list keeps it simple: 65 AI video agent skills and tools that help Claude Code, Codex, Cursor and other coding agents make real videos, from video-as-code render engines to editing agents and caption tools. It focuses on agent-made video, not text-to-video models. Each entry is one line: name, what it does, and link.
+Coding agents can now write, render and edit video: HTML or React becomes an MP4, a topic becomes a narrated explainer, and a long recording becomes short clips. This list keeps it simple: 67 AI video agent skills and tools that help Claude Code, Codex, Cursor and other coding agents make real videos, from video-as-code render engines to editing agents and caption tools. It focuses on agent-made video, not text-to-video models. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Video Render Engines](#video-render-engines) (6)
-- [Agent Video Skills](#agent-video-skills) (34)
+- [Agent Video Skills](#agent-video-skills) (36)
 - [Editing and Production Agents](#editing-and-production-agents) (22)
 - [Motion, Effects and Export](#motion-effects-and-export) (3)
 - [Related Lists](#related-lists)
@@ -67,6 +67,8 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [OpenTV](https://github.com/nexu-io/opentv) | Free Apache-2.0 open-source short drama and motion comic studio with 210-plus remixable templates, driven by 20-plus coding agents over MCP, local-first with free local models |
 | [make-the-film](https://github.com/JamesDimachkie/make-the-film) | Free Apache-2.0 57-line skill that makes short films and motion pieces from scratch in code with synced picture and sound, for Claude Code, Codex, Cursor and more |
 | [splat-walkthrough](https://github.com/michaelrubloff/splat-walkthrough) | Free Apache-2.0 skill that turns a Gaussian splat scan of a real place into a phone-style walkthrough video, rendered with Remotion, HyperFrames or PlayCanvas |
+| [Awesome Video Skills](https://github.com/awesome-video-skills/awesome-video-skills) | Free MIT skill that plans, animates, narrates and self-checks an MP4 from one prompt, rendered locally in code with no account or API key. |
+| [AI Film Agent Skill](https://github.com/Jaden-CHI/ai-film-agent-skill) | Free MIT pack of 9 skills for AI short films, teasers and Shorts - logline scoring, linted shot lists, still and motion prompts, continuity QC and ffmpeg assembly, no signup or API key. |
 
 ## Editing and Production Agents
 
